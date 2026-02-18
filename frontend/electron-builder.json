@@ -1,0 +1,20 @@
+{
+  "appId": "com.complyai.app",
+  "productName": "COMPLY-AI Beta",
+  "copyright": "Copyright © 2025 COMPLY-AI",
+  "directories": {
+    "output": "dist_electron"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*"
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "electron/icon.png" 
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}

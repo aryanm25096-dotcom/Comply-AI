@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+serviceAccountKey.json
+comply_ai_backup.db

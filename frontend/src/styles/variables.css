@@ -1,0 +1,87 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* Colors */
+    --bg: #080a0e;
+    --surface: #0f1117;
+    --surface2: #161b25;
+    --border: #1e2535;
+    --accent: #f0a500;
+    --accent2: #3d7fff;
+    --red: #ff4444;
+    --green: #22d47a;
+    --text: #c8d4e8;
+    --text-dim: #5a6a80;
+
+    /* Fonts */
+    --font-heading: 'Syne', sans-serif;
+    --font-mono: 'Space Mono', monospace;
+
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-mono);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    font-size: 14px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    color: white;
+    margin-bottom: var(--space-sm);
+    font-weight: 700;
+}
+
+button {
+    cursor: pointer;
+    font-family: var(--font-mono);
+    border: none;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+input {
+    font-family: var(--font-mono);
+    outline: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--surface2);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--border);
+}
